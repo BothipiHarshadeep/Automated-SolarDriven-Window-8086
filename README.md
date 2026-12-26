@@ -1,107 +1,137 @@
-# 1. Project Title
-**Design of an Automated DC Motor-Driven Solar Window using STUDY-DCM-1077 Module and 8086 Microprocessor**
+# Automated DC Motor-Driven Solar Window using 8086 Microprocessor
 
-# 2. Project Overview
-This project focuses on designing an automated solar window system using a DC motor controlled through the 8086 microprocessor. The STUDY-DCM-1077 module is used as part of the hardware setup to explore microprocessor-based motor interfacing and automation.
+**Academic Major Project | Group 15**
 
-The primary idea is to automate the opening and closing mechanism of a window using a motor-driven arrangement, reducing the need for manual operation.
+## 1. Project Overview
 
-# 3. Objectives
-- To design an automated DC motor-driven window mechanism.
-- To understand the architecture and operation of the 8086 microprocessor.
-- To interface a DC motor with the 8086 microprocessor.
-- To study hardware interfacing using the STUDY-DCM-1077 module.
-- To explore the application of microprocessors in automation systems.
+This project focuses on designing an automated DC motor-driven solar window using the 8086 microprocessor and STUDY-DCM-1077 module.
 
-# 4. Components / Hardware Used
-- 8086 Microprocessor
+The system aims to automate window opening and closing through microprocessor-based motor control and hardware interfacing.
+
+## 2. Objectives
+
+- Design an automated DC motor-driven window mechanism.
+- Understand 8086 microprocessor architecture and programming.
+- Interface a DC motor with the 8086 microprocessor.
+- Explore hardware integration using the STUDY-DCM-1077 module.
+- Study microprocessor-based automation applications.
+
+## 3. Hardware Components
+
+- 8086 Microprocessor Development Board (DYNA-86)
 - STUDY-DCM-1077 Module
 - DC Motor
-- Motor interfacing circuit
+- Motor interfacing circuitry
 - Connecting wires
 - Power supply
-- Window prototype/mechanical arrangement
+- Mechanical window arrangement
 
-# 5. Software and Tools Used
+## 4. Software and Tools
+
 - 8086 Assembly Language
-- 8086 Microprocessor Development Environment
+- DYNA-86 Development Board
 - STUDY-DCM-1077 Experimental Module
 
-# 6. Working Principle
-The system is designed to control the opening and closing movement of a solar window using a DC motor.
+## 5. Working Principle
 
-The 8086 microprocessor generates control signals through an interfacing arrangement. These signals are intended to operate the motor in the required direction, allowing the window mechanism to move between its open and closed positions.
+The proposed system uses the 8086 microprocessor to generate control signals through an appropriate interfacing arrangement.
 
-The motor acts as the driving element, converting electrical energy into mechanical motion to operate the window.
+These signals are intended to control the DC motor, which converts electrical energy into mechanical motion to operate the window mechanism.
 
-# 7. Block Diagram
+The motor-driven arrangement is designed to support automated opening and closing of the window.
 
-**Proposed System Architecture:**
+## 6. Block Diagram
 
-Input / Control Signals  
-↓  
-8086 Microprocessor  
-↓  
-Motor Interfacing Circuit  
-↓  
-DC Motor  
-↓  
-Mechanical Window Arrangement
+```text
+       Input / Control Signals
+                 |
+                 v
+        8086 Microprocessor
+                 |
+                 v
+       Motor Interfacing Circuit
+                 |
+                 v
+             DC Motor
+                 |
+                 v
+       Mechanical Window System
+```
 
-The block diagram represents the intended control path from the microprocessor to the motor-driven window mechanism.
+## 7. Implementation
 
-# 8. Implementation
 The project involves the following stages:
 
-1. Studying the 8086 microprocessor architecture and its interfacing capabilities.
-2. Understanding the STUDY-DCM-1077 experimental module.
-3. Developing the motor-control logic using 8086 assembly language.
-4. Designing the interfacing arrangement between the microprocessor and DC motor.
-5. Integrating the motor with the mechanical window arrangement.
-6. Testing and troubleshooting the motor-control operation.
+1. Studying the 8086 microprocessor architecture.
+2. Understanding the DYNA-86 development board.
+3. Studying the STUDY-DCM-1077 module.
+4. Developing motor-control logic using 8086 assembly language.
+5. Designing the hardware interfacing arrangement.
+6. Integrating and testing the motor-driven window mechanism.
 
-# 9. Results and Output Images
-The project involves developing a microprocessor-based motor control system for automated window operation.
+## 8. Results and Project Status
 
-The hardware integration and DC motor interfacing are being investigated. Motor operation and complete automated window functionality remain under development.
+The hardware setup and interfacing arrangements have been studied and documented.
 
-**Project Images:**
-- Hardware setup
-- 8086 interfacing arrangement
-- Circuit diagram
-- Window prototype
+The DC motor interfacing and complete automated window operation are under development and troubleshooting.
 
-(Add your actual project photographs and simulation outputs here.)
+## 9. Project Gallery
 
-# 10. Future Improvements
-- Integration of temperature and light sensors for automatic window operation.
-- Implementation of automatic opening and closing based on environmental conditions.
-- Addition of position feedback for accurate motor control.
-
----
-
-# Project Gallery
-
-## 1. 8086 Interfacing Arrangement
+### 8086 Interfacing Arrangement
 
 ![Interfacing Arrangement](Circuit_Diagram/interfacing_arrangement.webp.png)
 
-## 2. Connection Diagram
+### Connection Diagram
 
 ![Connection Diagram](Circuit_Diagram/connection_diagram.webp.png)
 
-## 3. Proposed Window Concept Design
+### Proposed Window Concept Design
 
 ![Window Concept](Images/window_concept_design.webp.png)
 
-*Proposed mechanical design; not physically built.*
+*Conceptual design of the proposed solar window.*
 
-## 4. Hardware Setup
+### Hardware Setup
 
 ![Hardware Setup](Images/hardware_setup.webp.jpeg)
 
-*DYNA-86 8086 development board interfaced with the STUDY-DCM module.*
+*DYNA-86 development board and STUDY-DCM-1077 module.*
 
----
-- Integration of limit switches for safe window movement.
-- Development of a smart window system with advanced automation capabilities.
+## 10. Repository Structure
+
+```text
+automated-solar-window-8086/
+│
+├── README.md
+├── Code/
+│   ├── README.md
+│   └── 8086_program.asm
+│
+├── Circuit_Diagram/
+│   ├── interfacing_arrangement.png
+│   └── connection_diagram.png
+│
+├── Images/
+│   ├── window_concept_design.png
+│   └── hardware_setup.png
+│
+└── Documentation/
+    └── project_report.pdf
+```
+
+## 11. Future Improvements
+
+- Integration of temperature and light sensors.
+- Automatic window operation based on environmental conditions.
+- Position feedback for accurate motor control.
+- Limit switches for safe operation.
+- Integration with smart building automation systems.
+
+## 12. Learning Outcomes
+
+- Practical understanding of 8086 microprocessor architecture.
+- Hardware interfacing and motor-control concepts.
+- Assembly language programming.
+- System integration and troubleshooting.
+- Application of microprocessors in automation.
+
