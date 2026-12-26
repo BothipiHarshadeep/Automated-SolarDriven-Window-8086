@@ -77,5 +77,31 @@ The hardware integration and DC motor interfacing are being investigated. Motor 
 - Integration of temperature and light sensors for automatic window operation.
 - Implementation of automatic opening and closing based on environmental conditions.
 - Addition of position feedback for accurate motor control.
+
+---
+
+# Project Gallery
+
+## 1. 8086 Interfacing Arrangement
+
+![Interfacing Arrangement](Circuit_Diagram/interfacing_arrangement.webp.png)
+
+## 2. Connection Diagram
+
+![Connection Diagram](Circuit_Diagram/connection_diagram.webp.png)
+
+## 3. Proposed Window Concept Design
+
+![Window Concept](Images/window_concept_design.webp.png)
+
+*Proposed mechanical design; not physically built.*
+
+## 4. Hardware Setup
+
+![Hardware Setup](Images/hardware_setup.webp.png)
+
+*DYNA-86 8086 development board interfaced with the STUDY-DCM module.*
+
+---
 - Integration of limit switches for safe window movement.
 - Development of a smart window system with advanced automation capabilities.
