@@ -1,7 +1,5 @@
 # Automated DC Motor-Driven Solar Window using 8086 Microprocessor
 
-**Academic Major Project | Group 15**
-
 ## 1. Project Overview
 
 This project focuses on designing an automated DC motor-driven solar window using the 8086 microprocessor and STUDY-DCM-1077 module.
