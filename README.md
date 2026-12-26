@@ -98,7 +98,7 @@ The hardware integration and DC motor interfacing are being investigated. Motor 
 
 ## 4. Hardware Setup
 
-![Hardware Setup](Images/hardware_setup.webp.png)
+![Hardware Setup](Images/hardware_setup.webp.jpeg)
 
 *DYNA-86 8086 development board interfaced with the STUDY-DCM module.*
 
